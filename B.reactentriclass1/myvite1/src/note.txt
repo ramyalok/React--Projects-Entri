@@ -1,0 +1,59 @@
+😎What is React?
+React is a front-end JavaScript library.
+React was developed by the Facebook Software Engineer Jordan Walke.
+React is also known as React.js or ReactJS.
+React is a tool for building UI components.
+
+😎How does React Work?
+React creates a VIRTUAL DOM in memory.
+Instead of manipulating the browser's DOM directly, React creates a virtual DOM in memory, where it does all the necessary manipulating, before making the changes in the browser DOM.
+React only changes what needs to be changed!
+
+😎Setting up a React Environment
+First, make sure you have Node.js installed. You can check by running this in your terminal:
+node -v
+If Node.js is installed, you will get a result with the version number:
+v22.15.0
+If not, you will need to install Node.js.
+
+😎Install a Build Tool (Vite)
+When you have Node.js installed, you can start creating a React application by choosing a build tool.
+run this command to install Vite:
+
+😎npm install -g create-vite
+If the installation was a success, you will get a result like this:--added 1 package in 649ms
+😎Create a React Application
+Run this command to create a React application named my-react-app:
+
+🔍npm create vite@latest my-react-app -- --template react
+
+If you get this message, just press y and press Enter to continue:
+Need to install the following packages:
+create-vite@6.5.0
+Ok to proceed? (y)
+If the creation was a success, you will get a result like this:
+
+
+> npx
+> create-vite my-react-app --template react
+
+|
+o  Scaffolding project in C:\Users\stale\my-react-app...
+|
+—  Done. Now run:
+//change directory to the file name
+  cd my-react-app
+  npm install
+  npm run dev
+
+
+  //function components  rafce
+  //class components rcc
+
+  🔑 Difference Between Functional and Class Component
+Functional Component              	Class Component
+Uses function                       	Uses class
+Uses Hooks	                          Uses lifecycle methods
+Simple syntax	                        More code
+No this keyword	                       Uses this
+Mostly used now	                          Older method

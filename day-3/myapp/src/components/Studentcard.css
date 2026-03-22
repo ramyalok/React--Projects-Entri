@@ -1,0 +1,15 @@
+.card{
+
+    background-color: rgb(138, 195, 245);
+    border:2px solid navy;
+    height:280px;
+    width:300px;
+
+}
+.card h2{
+    color:red;
+
+}
+.card p{
+color:rgb(172, 92, 92);
+}

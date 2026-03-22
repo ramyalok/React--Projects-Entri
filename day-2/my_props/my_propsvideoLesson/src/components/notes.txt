@@ -1,0 +1,65 @@
+😍 1st learn ls: 1 props ,greet1,greet welcome
+😍 2nd:learn states in  Product.jsx
+😍 3rd:learn count.js//prg
+😍 4th:learn destructprops.jsx
+😍 5th:learn login.js/signup.js/event hanadling
+😍6th;life cycle methods //header.jsx
+😍7th updating//mounting
+
+//life cycle methods //header.jsx
+//1.MOunting
+constructor()  //header.jsx
+//2.getDerivedStateFromProps() 
+this method is called before rendering the elemnts in dom
+//3.render()
+//4.componentDidMount()
+
+
+
+// componentDidMount() is a React lifecycle method used in class components.
+// It runs after the component is mounted (inserted into the DOM).
+
+
+//five build in methods updating 
+render()it trigger update the state
+getDerivedStateFromProps
+shouldcomponentupdate
+getsnapshotbeforeupdate
+componentdidupdate//show.jsx
+
+
+//
+
+and march 13 after vara video class hooks  usestate part 1
+learned input,counterfunction,counterfun1,name
+
+4️⃣ Interview Point (Important)
+
+There are 3 ways to pass data in React:
+
+1️⃣ Props
+
+<Greet name="Rajini" />
+
+2️⃣ Children
+
+<Greet>
+  <p>Hello</p>
+</Greet>
+
+3️⃣ State
+
+Used for dynamic data.
+
+
+
+Key Differences: Props vs. State
+Aspect 	Props	State
+😎Props                                                                                                     😎   State
+Props	State::Data Flow	Passed from parent to child components (unidirectional flow).                     	  Managed within the component itself.
+Mutability	::Immutable (read-only) in the receiving component; cannot be changed directly.       	            Mutable; can be updated using useState hook or this.setState method.
+Ownership::	Owned by the parent component that passes them down.	                                              Owned and managed by the component where it's defined.
+Purpose	::Used to configure child components, make them reusable,                                               Used for handling data that changes over time, often due to user input, events, or API responses.
+ and pass data/event handlers down the tree.	  
+Access	::Accessed via function arguments (functional components) or this.props (class components).       	     Accessed via the useState hook (functional components) or this.state (class components).
+Re-rendering::	A change in props for a child component triggers a re-render of that component.                 	A change in state triggers a re-render of the component and potentially its children.
